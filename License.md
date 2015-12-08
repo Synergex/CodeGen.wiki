@@ -1,5 +1,3 @@
-# CodeGen License
-
 CodeGen is published under the terms of the "New BSD License (BSD)". The terms of the license are: 
 
 Copyright (c) 2012, Synergex International, Inc.
