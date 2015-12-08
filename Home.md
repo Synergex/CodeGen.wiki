@@ -7,3 +7,4 @@ CodeGen was primarily developed to generate Synergy DBL source code, but can als
 ## Requirements
 CodeGen is developed using Visual Studio 2015 and the Synergy .NET development environment. In order to build or use CodeGen you MUST have a Synergy Development Environment and the latest version of Synergy DBL Integration for Visual Studio installed. For information on how to get started with CodeGen, refer to the documentation.
 
+[[images/synergexlogo.jpg]]
