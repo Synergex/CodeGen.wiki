@@ -1,7 +1,7 @@
-CodeGen is published under the terms of the "New BSD License (BSD)". The terms of the license are: 
+CodeGen is published under the terms of the **New BSD License (BSD)**. The terms of which are: 
 
 Copyright (c) 2012, Synergex International, Inc.
- All rights reserved. 
+All rights reserved. 
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 
 * Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. 
