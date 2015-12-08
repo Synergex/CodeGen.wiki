@@ -1,5 +1,3 @@
-# CodeGen Downloads
-
 This page allows you to download pre-built versions of CodeGen.
 
 ## Latest Release
