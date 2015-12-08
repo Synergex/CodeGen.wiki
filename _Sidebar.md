@@ -1,4 +1,4 @@
-* [[Wiki Home|Home]]
+* [[Home|Introduction to CodeGen]]
  * [[Documentation|Documentation]]
  * [[Downloads|Downloads]]
 * Useful Links
