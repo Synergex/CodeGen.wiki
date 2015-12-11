@@ -1,6 +1,7 @@
 * [[Home|Home]]
  * [[Requirements|Requirements]]
  * [[Documentation|Documentation]]
+ * [[Training Videos|Videos]]
  * [[Linux, Unix & OpenVMS|Linux,-Unix-&-OpenVMS]]
  * [[License|License]]
 * Useful Links
