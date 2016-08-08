@@ -7,7 +7,7 @@ To install and run CodeGen you will need:
 To build CodeGen from source code you will need:
 
 * Visual Studio 2015 Update 3
-* Synergy/DE 10.3.31
+* Synergy/DE 10.3.3a
 * Synergy DBL Integration for Visual Studio 10.3.3a
 * WiX Toolset 3.10.3
 * HelpSmith 3.5.2
