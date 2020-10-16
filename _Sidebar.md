@@ -1,6 +1,6 @@
 * [[Home|Home]]
  * [[Requirements|Requirements]]
- * [[Documentation|Documentation]]
+ * [Documentation](https://synergex.github.io/CodeGen)
  * [[Training Videos|Training Videos]]
  * [[License|License]]
 * Useful Links
